@@ -1,0 +1,19 @@
+# Muhammet Şakir Karabulutoğlu
+
+Web tabanlı yazılımlar ve süreç otomasyonları geliştiriyorum. Günlük işleri hızlandıran, kurulum gerektirmeyen ve telefondan rahat kullanılan çözümler yapmayı seviyorum.
+
+## Üzerinde çalıştığım işler
+
+**İntibak otomasyonu**
+İntibak süreçlerini elle yürütmek yerine otomatikleştiren bir sistem geliştiriyoruz.
+
+**[MAKY Joystick](https://github.com/msakir24/makyjoystick)** · [makyjoystick.com](https://makyjoystick.com)
+Kafe masasındaki karekodla telefonda açılan, kurulum gerektirmeyen oyun platformu. Tavla, satranç, mangala ve kelime oyunları; skor tablosu, turnuvalar ve çalışanlar için yönetim paneli var.
+
+## Teknolojiler
+
+TypeScript · React · Next.js · Supabase · PostgreSQL · Vitest · Cloudflare Pages
+
+## İletişim
+
+[LinkedIn](https://www.linkedin.com/in/muhammet-%C5%9F-karabuluto%C4%9Flu-b06439331)
