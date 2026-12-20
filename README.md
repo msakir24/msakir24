@@ -5,14 +5,14 @@ Web tabanlı yazılımlar ve süreç otomasyonları geliştiriyorum. Günlük i�
 ## Üzerinde çalıştığım işler
 
 **İntibak otomasyonu**
-İntibak süreçlerini elle yürütmek yerine otomatikleştiren bir web uygulaması geliştiriyoruz. C# ve .NET ile yazılıyor.
+Üniversite öğrencilerinin ders muafiyeti ve intibak başvurularını internetten alıp komisyon kararına kadar yöneten bir web uygulaması geliştiriyoruz. Öğrenci başvurusunu ve belgelerini yükler; bölüm ve komisyon inceleyip karar verir; dilekçe, karar listesi ve üst yazı PDF ya da Excel olarak üretilir. ASP.NET Core, Entity Framework ve SQL Server ile yazılıyor.
 
 **[MAKY Joystick](https://github.com/msakir24/makyjoystick)** · [makyjoystick.com](https://makyjoystick.com)
 Kafe masasındaki karekodla telefonda açılan, kurulum gerektirmeyen oyun platformu. Tavla, satranç, mangala ve kelime oyunları; skor tablosu, turnuvalar ve çalışanlar için yönetim paneli var.
 
 ## Teknolojiler
 
-C# · .NET · TypeScript · React · Next.js · Supabase · PostgreSQL · Vitest · Cloudflare Pages
+C# · ASP.NET Core · SQL Server · TypeScript · React · Next.js · Supabase · PostgreSQL · Vitest · Cloudflare Pages
 
 ## İletişim
 
